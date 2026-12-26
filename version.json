@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "url": "FlowStudio-update-1.4.1.zip",
-  "size": 9178592,
-  "sha256": "1d52ff4aad9b6d0abebd69f9d51aba2663ac85d0697972bff8df13c00797f1a5",
-  "date": "2026-12-27 03:36",
-  "notes": "v1.4.1\n· 彻底去掉 Edge 依赖：只用自己的程序窗口，代码里再没有任何浏览器调用\n· 老机器缺少 WebView2 运行时会明确提示并给官方下载链接\n· 清掉历史遗留的浏览器配置目录，占用更小"
+  "version": "1.4.2",
+  "url": "FlowStudio-update-1.4.2.zip",
+  "size": 9178643,
+  "sha256": "92695cf927246e7e4689ab46091b612e21410aad071504636ed38b74fb09bb1b",
+  "date": "2026-12-27 03:51",
+  "notes": "v1.4.2\n· 国内更新通道切到 Gitee，客户不用翻墙就能自动更新\n· Gitee 拉不到时自动回退 GitHub 与镜像\n· 窗口只用自己的界面，不再调用任何浏览器"
 }
