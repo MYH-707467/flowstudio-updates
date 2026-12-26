@@ -1,8 +1,8 @@
 {
-  "version": "1.5.1",
-  "url": "FlowStudio-update-1.5.1.zip",
-  "size": 11096462,
-  "sha256": "27ac232c67febafa83da44c9c4e04fa1e48ab2af7f95f6cbaef497280a6d4db8",
-  "date": "2026-12-27 04:35",
-  "notes": "桌面/任务栏图标改成 16~256 九种尺寸各自独立渲染，不再靠一张大图缩放，图标不再发虚\n桌面快捷方式自动指到当前这份程序\n其余同 1.5.0"
+  "version": "1.5.2",
+  "url": "FlowStudio-update-1.5.2.zip",
+  "size": 11096400,
+  "sha256": "735ff894d1e746f500e5f76a320cc20cd480c4e65a8717117613786f71fcf736",
+  "date": "2026-12-27 04:40",
+  "notes": "修掉工程文件夹里会积累 project.fsproj.tmp-xxx 残留的问题：保存失败/被强杀会自动清掉，打开工程时也会扫掉超过 10 分钟的残留\n其余同 1.5.1"
 }
