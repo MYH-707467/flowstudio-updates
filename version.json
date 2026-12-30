@@ -1,8 +1,8 @@
 {
-  "version": "1.6.2",
-  "url": "FlowStudio-update-1.6.2.zip",
-  "size": 8934283,
-  "sha256": "6b34c3e3643eb9b936da18d9dd9cff2155740776e6c89b40ae3a6e6a5b122cf2",
-  "date": "2026-12-30 13:52",
-  "notes": "百炼新版 sk-ws- 业务空间 Key 支持（填业务空间 ID 即可用）\nHappyWan Prime、Wan 3.0 接通，时长按各档上限自动收\nMiniMax H3 Max 新增（更快更便宜，480P/768P）\n模型管理页提示改成大白话，不再误判新 Key 无效"
+  "version": "1.6.3",
+  "url": "FlowStudio-update-1.6.3.zip",
+  "size": 8934525,
+  "sha256": "7e95ca472365de89d91d3c69e2324ecb5053c8694bf432988fd442f57f8291ac",
+  "date": "2026-12-30 14:06",
+  "notes": "业务空间ID填成LTAI开头AccessKey时当场提示；业务空间ID纠正为ws-kinslldxq7n69r88"
 }
